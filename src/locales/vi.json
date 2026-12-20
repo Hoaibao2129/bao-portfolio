@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "name": "Nguyen Van Hoai Bao",
+    "role": "Software Developer",
+    "location": "Đà Nẵng, Việt Nam",
+    "year": "2001"
+  },
+  "nav": {
+    "work": "Kinh nghiệm",
+    "stack": "Kỹ năng",
+    "contact": "Liên hệ"
+  },
+  "theme": {
+    "dark": "Tối",
+    "light": "Sáng"
+  },
+  "hero": {
+    "statement": "Biến bài toán nghiệp vụ thành phần mềm chạy được — và giữ cho nó vận hành ổn định trên production.",
+    "intro": "Software Developer với 4 năm kinh nghiệm ở cả công ty product lẫn outsourcing, làm từ database đến giao diện — và luôn làm việc sát với những người dùng sản phẩm mình xây.",
+    "ctaWork": "Xem kinh nghiệm",
+    "ctaContact": "Liên hệ",
+    "photoAlt": "Ảnh đại diện của Nguyễn Văn Hoài Bảo"
+  },
+  "about": {
+    "heading": "Giới thiệu",
+    "lead": "Mình là Bảo — Software Developer với hơn 4 năm kinh nghiệm xây dựng những sản phẩm được dùng hằng ngày.",
+    "paragraphs": [
+      "Mình đã làm ở cả công ty outsourcing lẫn product — Fastworld-Tech, Modelty Strategy & Consulting (Mediconcen VN) và MJ Art Group (BIDU) — trong các lĩnh vực y tế, bảo hiểm, F&B và thương mại điện tử. Thế mạnh chính là back-end, có kinh nghiệm front-end với Angular, React, và kiến thức AI như gọi LLM API, tool calling cho AI agent và RAG.",
+      "Ngoài kỹ thuật, điểm mạnh của mình là giao tiếp: mình dành thời gian hiểu đúng vấn đề, trao đổi với người dùng, BA, PO và đề xuất giải pháp để cả team cùng giải quyết. Mình cũng học nghiệp vụ mới khá nhanh."
+    ]
+  },
+  "experience": {
+    "heading": "Kinh nghiệm",
+    "items": [
+      {
+        "period": "03/2025 — Nay",
+        "company": "MJ Art Group · BIDU App",
+        "role": "Software Developer",
+        "summary": "Công ty product — sàn thương mại điện tử (Web & App) với hơn 200.000 người dùng. Mình đảm nhận khoảng 70% task backend.",
+        "highlights": [
+          "Thiết kế và phát triển tính năng mới, đồng thời điều chỉnh, nâng cấp các tính năng hiện có theo yêu cầu của PO — từ phân tích yêu cầu, chọn hướng giải pháp kỹ thuật đến triển khai lên production.",
+          "Xây dựng AI agent chatbot (Gemini, GPT) có tool calling cho team hỗ trợ seller, tự xử lý ~60–70% case trước đây cần developer, như đẩy lại đơn lỗi vận chuyển hay mở quyền sửa sản phẩm.",
+          "Phát triển các gói tính năng AI trả phí cho seller: tạo bài đăng sản phẩm bằng AI và báo cáo kinh doanh hằng tháng phát hiện sớm vấn đề doanh thu.",
+          "Xây dựng và vận hành workflow n8n đồng bộ sản phẩm, đơn hàng với KiotViet, Sapo, Nhanh.vn cho hơn 100 shop.",
+          "Phát triển microservices — service affiliate (Python) và service thông báo — giao tiếp bất đồng bộ qua Kafka.",
+          "Tối ưu các API quan trọng, giảm tải database; tích hợp AWS S3 lưu media và Firebase cho tính năng real-time, push notification.",
+          "Làm việc trực tiếp với người dùng, BA và PO để hiểu rõ tính năng, đề xuất giải pháp trước khi triển khai; xử lý sự cố production và ra hotfix nhanh."
+        ],
+        "skills": [
+          "Node.js",
+          "NestJS",
+          "Python",
+          "Kafka",
+          "RabbitMQ",
+          "Gemini API",
+          "OpenAI API",
+          "n8n",
+          "AWS S3",
+          "Firebase"
+        ]
+      },
+      {
+        "period": "07/2024 — 03/2025",
+        "company": "Modelty Strategy & Consulting · Mediconcen VN",
+        "role": "Software Developer",
+        "summary": "Outsourcing — nền tảng bồi thường bảo hiểm nhân thọ cho khách hàng Hong Kong.",
+        "highlights": [
+          "Phát triển tính năng cho nền tảng claim bảo hiểm và dashboard quản lý, giúp bệnh nhân yêu cầu bồi thường chi phí y tế từ các công ty bảo hiểm nhân thọ lớn.",
+          "Giao tiếp trực tiếp với khách hàng Hong Kong bằng tiếng Anh qua báo cáo hằng ngày và kênh hỗ trợ.",
+          "Viết test tự động với Jest và Cypress, tăng độ bao phủ test và giảm test thủ công.",
+          "Đóng gói các service NestJS bằng Docker và thiết lập CI/CD để deploy ổn định."
+        ],
+        "skills": [
+          "Node.js",
+          "NestJS",
+          "PostgreSQL",
+          "Docker",
+          "CI/CD",
+          "Jest",
+          "Cypress"
+        ]
+      },
+      {
+        "period": "12/2022 — 06/2024",
+        "company": "Fastworld-Tech",
+        "role": "Software Developer",
+        "summary": "Công ty product — hệ thống quản lý phòng khám nha khoa và F&B/POS.",
+        "highlights": [
+          "Xây dựng tính năng cốt lõi cho hệ thống quản lý phòng khám nha khoa và hệ thống F&B/POS cho chuỗi nhà hàng, quán cà phê.",
+          "Thiết kế RESTful API với MongoDB và làm tính năng trọn vẹn, từ giao diện Angular đến database."
+        ],
+        "skills": [
+          "Node.js",
+          "Express",
+          "Angular",
+          "MongoDB"
+        ]
+      }
+    ]
+  },
+  "stack": {
+    "heading": "Kỹ năng",
+    "groups": [
+      {
+        "label": "Ngôn ngữ",
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python"
+        ]
+      },
+      {
+        "label": "Back-end",
+        "items": [
+          "Node.js (NestJS, Express)",
+          "Python (FastAPI)"
+        ]
+      },
+      {
+        "label": "Front-end",
+        "items": [
+          "Angular",
+          "ReactJS",
+          "HTML/CSS"
+        ]
+      },
+      {
+        "label": "API & tích hợp",
+        "items": [
+          "RESTful API",
+          "WebSocket",
+          "webhooks",
+          "API bên thứ ba"
+        ]
+      },
+      {
+        "label": "Kiến trúc & messaging",
+        "items": [
+          "Microservices",
+          "Kafka",
+          "RabbitMQ"
+        ]
+      },
+      {
+        "label": "Cơ sở dữ liệu & cache",
+        "items": [
+          "PostgreSQL",
+          "MongoDB",
+          "Elasticsearch",
+          "Redis"
+        ]
+      },
+      {
+        "label": "AI & LLM",
+        "items": [
+          "Gemini API",
+          "OpenAI API",
+          "AI agents (tool calling)",
+          "chatbots"
+        ]
+      },
+      {
+        "label": "Phát triển với AI",
+        "items": [
+          "Spec-driven development",
+          "Claude Code",
+          "Cursor"
+        ]
+      },
+      {
+        "label": "Automation",
+        "items": [
+          "Workflow n8n"
+        ]
+      },
+      {
+        "label": "Cloud & DevOps",
+        "items": [
+          "AWS S3",
+          "Cloudflare R2",
+          "Firebase",
+          "Docker",
+          "CI/CD (GitLab, GitHub)"
+        ]
+      },
+      {
+        "label": "Kiểm thử",
+        "items": [
+          "Jest",
+          "Cypress"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Liên hệ",
+    "lead": "Bạn có ý tưởng sản phẩm? Cùng trao đổi nhé.",
+    "email": "hoaibao2129@gmail.com",
+    "github": "https://github.com/Hoaibao2129",
+    "linkedin": "https://www.linkedin.com/in/hoai-bao-nguyen"
+  },
+  "footer": {
+    "copyright": "© 2026 Nguyen Van Hoai Bao",
+    "location": "Đà Nẵng, Việt Nam"
+  }
+}

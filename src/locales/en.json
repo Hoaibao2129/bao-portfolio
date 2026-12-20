@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "name": "Nguyen Van Hoai Bao",
+    "role": "Software Developer",
+    "location": "Da Nang, Vietnam",
+    "year": "2001"
+  },
+  "nav": {
+    "work": "Work",
+    "stack": "Tech Stack",
+    "contact": "Contact"
+  },
+  "theme": {
+    "dark": "Dark",
+    "light": "Light"
+  },
+  "hero": {
+    "statement": "Turns business problems into working software — and keeps it running in production.",
+    "intro": "Software developer with 4 years at product and outsourcing companies, working from the database to the screen — and side by side with the people who use what I build.",
+    "ctaWork": "See experience",
+    "ctaContact": "Get in touch",
+    "photoAlt": "Portrait of Nguyen Van Hoai Bao"
+  },
+  "about": {
+    "heading": "About",
+    "lead": "I’m Bao — a software developer with 4+ years of experience building products people use every day.",
+    "paragraphs": [
+      "I’ve worked at both outsourcing and product companies — Fastworld-Tech, Modelty Strategy & Consulting (Mediconcen VN) and MJ Art Group (BIDU) — across healthcare, insurance, F&B and e-commerce. My core is back-end, with front-end experience in Angular and React, and hands-on AI work: LLM APIs, tool calling for AI agents and a working knowledge of RAG.",
+      "Beyond the code, my strength is communication. I take the time to understand the real problem, talk it through with users, BAs and POs, and propose a solution the whole team can move forward with. I also pick up new domains quickly."
+    ]
+  },
+  "experience": {
+    "heading": "Experience",
+    "items": [
+      {
+        "period": "03/2025 — Now",
+        "company": "MJ Art Group · BIDU App",
+        "role": "Software Developer",
+        "summary": "Product company — e-commerce marketplace (Web & App) with 200,000+ users. I cover about 70% of its backend tasks.",
+        "highlights": [
+          "Designed and built new features, and reworked and upgraded existing ones based on PO requirements — from analysing the request and choosing the technical approach to delivering it in production.",
+          "Built an AI agent chatbot (Gemini, GPT) with tool calling for the seller support team, resolving ~60–70% of cases that used to need a developer, such as re-pushing orders that failed on shipping and unlocking product edit permissions.",
+          "Developed paid AI features for sellers: AI-generated product posts and monthly business reports that flag revenue issues early.",
+          "Built and operate n8n workflows syncing products and orders with KiotViet, Sapo and Nhanh.vn for 100+ seller shops.",
+          "Developed microservices — an affiliate marketing service (Python) and a notification service — communicating asynchronously via Kafka.",
+          "Optimised critical APIs and reduced database load; integrated AWS S3 for media and Firebase for real-time features and push notifications.",
+          "Work directly with end users, BAs and POs to understand each feature and propose a solution before building it; triage production issues and ship hotfixes quickly."
+        ],
+        "skills": [
+          "Node.js",
+          "NestJS",
+          "Python",
+          "Kafka",
+          "RabbitMQ",
+          "Gemini API",
+          "OpenAI API",
+          "n8n",
+          "AWS S3",
+          "Firebase"
+        ]
+      },
+      {
+        "period": "07/2024 — 03/2025",
+        "company": "Modelty Strategy & Consulting · Mediconcen VN",
+        "role": "Software Developer",
+        "summary": "Outsourcing — life insurance claims platform for Hong Kong clients.",
+        "highlights": [
+          "Developed features for an insurance claims platform and management dashboard that let patients claim medical expenses from major life insurers.",
+          "Communicated directly with Hong Kong clients in English through daily reports and support chat.",
+          "Added automated tests with Jest and Cypress, raising coverage and cutting manual testing.",
+          "Containerised NestJS services with Docker and set up CI/CD pipelines for consistent deployments."
+        ],
+        "skills": [
+          "Node.js",
+          "NestJS",
+          "PostgreSQL",
+          "Docker",
+          "CI/CD",
+          "Jest",
+          "Cypress"
+        ]
+      },
+      {
+        "period": "12/2022 — 06/2024",
+        "company": "Fastworld-Tech",
+        "role": "Software Developer",
+        "summary": "Product company — dental clinic management and F&B/POS systems.",
+        "highlights": [
+          "Built core features for a dental clinic management system and an F&B/POS system for restaurant and café chains.",
+          "Designed RESTful APIs with MongoDB and delivered features end to end, from Angular UI to database."
+        ],
+        "skills": [
+          "Node.js",
+          "Express",
+          "Angular",
+          "MongoDB"
+        ]
+      }
+    ]
+  },
+  "stack": {
+    "heading": "Tech Stack",
+    "groups": [
+      {
+        "label": "Languages",
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python"
+        ]
+      },
+      {
+        "label": "Back-end",
+        "items": [
+          "Node.js (NestJS, Express)",
+          "Python (FastAPI)"
+        ]
+      },
+      {
+        "label": "Front-end",
+        "items": [
+          "Angular",
+          "ReactJS",
+          "HTML/CSS"
+        ]
+      },
+      {
+        "label": "APIs & integration",
+        "items": [
+          "RESTful API",
+          "WebSocket",
+          "webhooks",
+          "third-party APIs"
+        ]
+      },
+      {
+        "label": "Architecture & messaging",
+        "items": [
+          "Microservices",
+          "Kafka",
+          "RabbitMQ"
+        ]
+      },
+      {
+        "label": "Databases & caching",
+        "items": [
+          "PostgreSQL",
+          "MongoDB",
+          "Elasticsearch",
+          "Redis"
+        ]
+      },
+      {
+        "label": "AI & LLM",
+        "items": [
+          "Gemini API",
+          "OpenAI API",
+          "AI agents (tool calling)",
+          "chatbots"
+        ]
+      },
+      {
+        "label": "AI-assisted development",
+        "items": [
+          "Spec-driven development",
+          "Claude Code",
+          "Cursor"
+        ]
+      },
+      {
+        "label": "Automation",
+        "items": [
+          "n8n workflows"
+        ]
+      },
+      {
+        "label": "Cloud & DevOps",
+        "items": [
+          "AWS S3",
+          "Cloudflare R2",
+          "Firebase",
+          "Docker",
+          "CI/CD (GitLab, GitHub)"
+        ]
+      },
+      {
+        "label": "Testing",
+        "items": [
+          "Jest",
+          "Cypress"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Contact",
+    "lead": "Have a product in mind? Let’s talk.",
+    "email": "hoaibao2129@gmail.com",
+    "github": "https://github.com/Hoaibao2129",
+    "linkedin": "https://www.linkedin.com/in/hoai-bao-nguyen"
+  },
+  "footer": {
+    "copyright": "© 2026 Nguyen Van Hoai Bao",
+    "location": "Da Nang, Vietnam"
+  }
+}

@@ -1,0 +1,24 @@
+.group {
+  display: flex;
+}
+
+.option {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  letter-spacing: inherit;
+  color: var(--color-muted);
+  transition: color 0.2s;
+}
+
+.option:hover,
+.option[aria-pressed='true'] {
+  color: var(--color-text);
+}
+
+.option[aria-pressed='true'] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

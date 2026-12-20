@@ -1,0 +1,27 @@
+.lead {
+  max-width: 880px;
+  margin: 0;
+  font-size: 46px;
+  line-height: 1.2;
+}
+
+.email {
+  font-size: 24px;
+  font-style: italic;
+}
+
+.socials {
+  display: flex;
+  gap: 24px;
+}
+
+@media (max-width: 640px) {
+  .lead {
+    font-size: 34px;
+  }
+
+  .email {
+    font-size: 20px;
+    overflow-wrap: anywhere;
+  }
+}

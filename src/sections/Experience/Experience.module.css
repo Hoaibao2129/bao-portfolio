@@ -1,0 +1,65 @@
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--color-rule);
+  transition: padding-left 0.35s ease;
+}
+
+.item:hover {
+  padding-left: 12px;
+}
+
+.period {
+  flex: 0 0 150px;
+  margin: 0;
+  font: 400 13px var(--font-mono);
+  color: var(--color-muted);
+}
+
+.details {
+  flex: 1 1 260px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.company {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.role {
+  margin: 0;
+  font-size: 17px;
+  font-style: italic;
+  color: var(--color-muted);
+}
+
+.summary {
+  margin: 6px 0 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding-left: 20px;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}

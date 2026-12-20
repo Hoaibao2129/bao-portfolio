@@ -1,0 +1,38 @@
+/* Design tokens — light by default, dark via [data-theme='dark'] on <html>. */
+:root {
+  --color-bg: #f3efe6;
+  --color-text: #1d1915;
+  --color-muted: #6b5f52;
+  --color-rule: #d9d1c3;
+  --color-slot: #e2dacb;
+
+  --color-panel: #4b2c1c;
+  --color-panel-text: #f3eee4;
+
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --gutter: 40px;
+  --content-width: 1040px;
+  --label-column: 160px;
+
+  --ease-wipe: cubic-bezier(0.7, 0, 0.2, 1);
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #14120f;
+  --color-text: #ece6db;
+  --color-muted: #a89d8e;
+  --color-rule: #2e2922;
+  --color-slot: #221e19;
+
+  color-scheme: dark;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --gutter: 16px;
+  }
+}

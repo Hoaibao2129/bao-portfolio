@@ -1,0 +1,42 @@
+.section {
+  position: relative;
+  scroll-margin-top: 24px;
+}
+
+.ruled::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: var(--color-rule);
+  transform-origin: left;
+}
+
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 64px;
+  padding: 48px 0 96px;
+}
+
+.split .heading {
+  flex: 0 0 var(--label-column);
+}
+
+.split .body {
+  flex: 1 1 480px;
+  min-width: 0;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 120px 0;
+  text-align: center;
+}
+
+.center .body {
+  display: contents;
+}

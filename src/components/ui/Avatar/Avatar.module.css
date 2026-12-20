@@ -1,0 +1,36 @@
+.ring {
+  padding: 10px;
+  border-radius: 50%;
+  border: 1px solid rgb(243 238 228 / 0.35);
+}
+
+.image,
+.placeholder {
+  display: block;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(243 238 228 / 0.12);
+  font: 400 40px var(--font-serif);
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: var(--color-panel-text);
+}
+
+@media (max-width: 480px) {
+  .image,
+  .placeholder {
+    width: 200px;
+    height: 200px;
+  }
+}

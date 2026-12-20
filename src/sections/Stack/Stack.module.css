@@ -1,0 +1,27 @@
+.list {
+  margin: 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.label {
+  flex: 0 0 190px;
+  font: 400 12px var(--font-mono);
+  letter-spacing: 0.08em;
+  color: var(--color-muted);
+}
+
+.items {
+  flex: 1 1 300px;
+  min-width: 0;
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.5;
+}
